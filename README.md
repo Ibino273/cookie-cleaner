@@ -4,7 +4,7 @@ Piccolo programma per Windows che cancella i cookie di **Google Chrome** e **Mic
 
 ## Come si usa
 
-1. Scarica `CookieCleaner.exe` dalla pagina [Releases](../../releases) e mettilo in una cartella fissa (per esempio Documenti).
+1. Scarica [`CookieCleaner.exe`](../../raw/main/CookieCleaner.exe) e mettilo in una cartella fissa (per esempio Documenti).
 2. Fai doppio clic: si apre la finestra con le impostazioni e il registro.
 3. Spunta **Avvia con Windows**.
 4. Chiudi la finestra: il programma resta attivo con un'icona a biscotto vicino all'orologio.
